@@ -11,6 +11,10 @@
 ```
 
 # 🛡️ Emniyet-Kritik Sistemler Müfredatı & Mühendislik El Kitabı
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### *Safety-Critical Systems Engineering, Architecture & Certification Bible*
 
 **Havacılık (Aerospace) · Savunma (Defense) · Uzay (Space) · Otonom Otomotiv (Automotive) · Raylı Sistemler (Rail)**
